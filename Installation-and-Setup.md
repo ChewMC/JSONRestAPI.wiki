@@ -12,13 +12,14 @@ Installation is a breeze, setting up is the harder bit.
 The plugin needs to listen on `6548/TCP`.
 
 This varies greatly depending on the host, so see below for specific setup guides for them.
-If you want to add a host's instructions, [contact me](support)!
 
 If you get a "PORT IN USE" warning on startup, change the port in the config to something else. See below for any specific host instructions.
 
 ### Host Specfic Setups
 
-Below are host-specific instructions.
+Below are host-specific instructions. A host being here does not imply endorsement or promotion, they are simply guides if you happen to use them. 
+
+If you want to add a host's instructions, [contact me](support)!
 
 #### Dedicated/VPS hosts
 
