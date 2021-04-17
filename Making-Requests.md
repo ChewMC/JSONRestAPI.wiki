@@ -16,7 +16,7 @@ Since the key is a parameter, you can simply append `?key=YOUR_KEY_HERE` for exa
 
 ## `POST` requests
 
-By default, POST requests require an auth key, and optionally a `username` or `uuid` parameter to get user-specific data.
+By default, POST requests require an auth key, and a `username` or `uuid` parameter to get user-specific data. This value can be randomized if it's not necessary to get any specific data.
 
 The default root route can take a `request` parameter to send whatever you want. It will be parsed as normal and returned.
 
