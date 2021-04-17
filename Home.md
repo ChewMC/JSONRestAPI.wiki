@@ -6,7 +6,7 @@ It's designed to be super-lightweight, and most of the work is done by you!
 
 ## Table of Contents
 
- - [Installing](install)
+ - [Installing](Installation-and-Setup)
  - [Configuring](config)
    - [Adding Routes](config#routes)
  - [Requests and Responses](requests)
