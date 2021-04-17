@@ -14,7 +14,7 @@ The server can respond with various different codes. See below for what happened
 
 This means your request worked and is good! Check for a response.
 
-## `400 Bad Request`
+### `400 Bad Request`
 
 This is sent for one of many reasons:
 
